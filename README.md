@@ -180,3 +180,7 @@ Nessun dato viene inviato in rete, tranne i download da GitHub e le richieste a 
 ## Licenza
 
 MIT. HackForge non è affiliato ad Apple. macOS va usato solo su hardware posseduto legalmente.
+
+---
+
+**Progetto di [Davide Andaloro](https://andalorodavide.pages.dev).** Altri progetti e lavori nel [portfolio](https://andalorodavide.pages.dev).
