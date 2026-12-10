@@ -51,6 +51,24 @@ percorso della EFI e `istruzioni.txt`. Ogni passo resta navigabile per chi vuole
     USB, GPU, NVMe, SMC, kext di terze parti) e propone le correzioni; con un clic **rigenera la EFI**
     applicando quirk, boot-args e kext esclusi, e la riverifica con `ocvalidate`.
 
+## Screenshot
+
+Il wizard, passo per passo.
+
+| Analisi macchina | Compatibilità |
+| --- | --- |
+| ![Analisi della macchina: CPU, scheda madre, firmware e dischi](screenshots/passo-01-analisi.png) | ![Verifica di compatibilità: versioni, kext e avvisi](screenshots/passo-04-compatibilita.png) |
+
+| Versione macOS | Installer pronto |
+| --- | --- |
+| ![Scelta della versione macOS consigliata](screenshots/passo-03-versione.png) | ![Installer macOS scaricato e pronto](screenshots/passo-05c-installer-pronto.png) |
+
+| EFI pronta e verificata | Istruzioni e script USB |
+| --- | --- |
+| ![EFI pronta e verificata con ocvalidate](screenshots/passo-06c-efi-risultato.png) | ![Istruzioni con BIOS, USB e comandi](screenshots/passo-07-istruzioni.png) |
+
+Le altre schermate (disco, download, avanzamento) sono in [`screenshots/`](screenshots/).
+
 ## Avvio
 
 ```bash
